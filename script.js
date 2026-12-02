@@ -9,6 +9,7 @@ const MSG = {
   general: "¡Hola Pascal! Me gustaría recibir información sobre el hospital.",
   urgencia: "¡Hola Pascal! Mi mascota necesita atención de urgencia. ¿Pueden recibirnos ahora?",
   camino: "¡Hola Pascal! Tengo una urgencia con mi mascota y voy en camino. ¿Pueden recibirnos?",
+  gatos: "¡Hola Pascal! Quiero información del hospital para gatos. ¿Me pueden orientar?",
   especialidad: "¡Hola Pascal! Quiero agendar una consulta con un especialista para mi mascota.",
   cardiologia: "¡Hola Pascal! Quiero agendar una consulta de cardiología para mi mascota.",
   odontologia: "¡Hola Pascal! Quiero agendar una revisión dental (odontología) para mi mascota.",
