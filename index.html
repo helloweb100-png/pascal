@@ -43,11 +43,13 @@ setTimeout(function(){ if(!window.__pascal){ document.documentElement.classList.
   "image": "assets/img/hospital-letrero.jpg",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Calzada Zavaleta 703, Plaza Paraíso",
+    "streetAddress": "43 Poniente 106, Col. Huexotitla",
     "addressLocality": "Puebla",
+    "addressRegion": "Puebla",
+    "postalCode": "72534",
     "addressCountry": "MX"
   },
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=Calzada+Zavaleta+703+Plaza+Paraiso+Puebla"
+  "hasMap": "https://maps.app.goo.gl/BgYJvDNaPbnvczfw9"
 }
 </script>
 </head>
@@ -65,6 +67,7 @@ setTimeout(function(){ if(!window.__pascal){ document.documentElement.classList.
     <symbol id="i-tooth" viewBox="0 0 24 24"><path d="M7 4c-2.5 0-4 2-4 4.5C3 12 6 12 6.5 16c.3 2 .8 4 2 4s1.5-3 3.5-3 2.2 3 3.5 3 1.7-2 2-4c.5-4 3.5-4 3.5-7.5C21 6 19.5 4 17 4c-2 0-3 1-5 1S9 4 7 4z"/></symbol>
     <symbol id="i-ribbon" viewBox="0 0 24 24"><path d="M12 3c-3 0-5 2-5 4.5 0 3 5 7 5 7s5-4 5-7C17 5 15 3 12 3z"/><path d="M9.5 13.5L6 21l4-2 2 2 2-2 4 2-3.5-7.5"/></symbol>
     <symbol id="i-bone" viewBox="0 0 24 24"><path d="M8 5.5a2.2 2.2 0 0 0-4 1.2 2.2 2.2 0 0 0 1.5 2l9.5 9.5a2.2 2.2 0 0 0 4.6.8 2.2 2.2 0 0 0-2-3.6L8.9 6.5A2.2 2.2 0 0 0 8 5.5z"/></symbol>
+    <symbol id="i-cat" viewBox="0 0 24 24"><path d="M4.5 4l3.6 3.4a9 9 0 0 1 7.8 0L19.5 4v9a7.5 7.5 0 0 1-15 0z"/><path d="M9.3 12.2v.6M14.7 12.2v.6M10.7 15.4l1.3.9 1.3-.9"/></symbol>
     <symbol id="i-paw" viewBox="0 0 24 24"><circle cx="6.5" cy="10" r="2"/><circle cx="10" cy="5.5" r="2"/><circle cx="14" cy="5.5" r="2"/><circle cx="17.5" cy="10" r="2"/><path d="M12 11c-3 0-5.5 3.5-5.5 6 0 2 1.5 2.5 3 2s1.8-.8 2.5-.8 1.5.3 2.5.8 3 0 3-2c0-2.5-2.5-6-5.5-6z"/></symbol>
     <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></symbol>
     <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
@@ -149,7 +152,10 @@ setTimeout(function(){ if(!window.__pascal){ document.documentElement.classList.
 
   <div class="hero__grid">
     <div class="hero__copy" id="heroCopy">
-      <p class="chip-live"><span class="dot-rojo" aria-hidden="true"></span>Guardia activa · Urgencias 24 horas</p>
+      <div class="hero__chips">
+        <p class="chip-live"><span class="dot-rojo" aria-hidden="true"></span>Guardia activa · Urgencias 24 horas</p>
+        <p class="chip-live chip-live--gatos"><svg class="ic" aria-hidden="true"><use href="#i-cat"/></svg>Hospital para gatos</p>
+      </div>
       <h1 id="hero-t" class="h1">
         <span class="h1__l"><span class="wd" style="--i:0"><span>Tu</span></span> <span class="wd" style="--i:1"><span>mascota</span></span> <span class="wd" style="--i:2"><span>no</span></span> <span class="wd" style="--i:3"><span>entiende</span></span> <span class="wd" style="--i:4"><span>de</span></span> <span class="wd" style="--i:5"><span>horarios.</span></span></span>
         <span class="h1__l grad"><span class="wd" style="--i:6"><span>Nosotros</span></span> <span class="wd" style="--i:7"><span>tampoco.</span></span></span>
@@ -269,7 +275,7 @@ setTimeout(function(){ if(!window.__pascal){ document.documentElement.classList.
 
       <div class="urg__cta" data-reveal="up">
         <a class="btn btn--nar btn--lg mag" data-wa="camino" href="#contacto"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>Voy en camino con mi mascota</a>
-        <a class="link-claro" href="tel:+522223346140"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Prefiero llamar a urgencias</a>
+        <a class="link-claro" href="tel:+522222436473"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Prefiero llamar a urgencias</a>
       </div>
     </div>
   </div>
@@ -404,7 +410,7 @@ setTimeout(function(){ if(!window.__pascal){ document.documentElement.classList.
       <ul class="filas" id="filas">
         <li class="fila is-on" data-i="0" style="--c:#00A9EE">
           <button class="fila__btn" type="button" aria-expanded="true" aria-controls="fp0"><span class="fila__n">01</span><span class="fila__t"><strong>Sala de espera</strong><small>Un lugar para esperar con calma, con tu mascota a tu lado.</small></span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-          <div class="fila__body" id="fp0"><div class="fila__in"><div class="prev prev--g" style="--c:#00A9EE;--c2:#0A63B8"><svg class="ic" aria-hidden="true"><use href="#i-chair"/></svg><b>Sala de espera</b></div></div></div>
+          <div class="fila__body" id="fp0"><div class="fila__in"><div class="prev"><img src="assets/img/sala-de-espera.jpg" width="1600" height="913" loading="lazy" decoding="async" alt="Ilustración de la sala de espera del hospital con la mascota doctor y otras mascotas esperando su turno"></div></div></div>
         </li>
         <li class="fila" data-i="1" style="--c:#36A93A">
           <button class="fila__btn" type="button" aria-expanded="false" aria-controls="fp1"><span class="fila__n">02</span><span class="fila__t"><strong>Consultorio</strong><small>Consulta general y de especialidad, cara a cara con tu médico.</small></span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
@@ -424,7 +430,7 @@ setTimeout(function(){ if(!window.__pascal){ document.documentElement.classList.
         </li>
         <li class="fila" data-i="5" style="--c:#A4CD39">
           <button class="fila__btn" type="button" aria-expanded="false" aria-controls="fp5"><span class="fila__n">06</span><span class="fila__t"><strong>Hotel</strong><small>Un lugar donde tu mascota se queda cuidada mientras tú no estás.</small></span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-          <div class="fila__body" id="fp5"><div class="fila__in"><div class="prev prev--g" style="--c:#A4CD39;--c2:#36A93A"><svg class="ic" aria-hidden="true"><use href="#i-bed"/></svg><b>Hotel</b></div></div></div>
+          <div class="fila__body" id="fp5"><div class="fila__in"><div class="prev"><img src="assets/img/hotel.jpg" width="1600" height="913" loading="lazy" decoding="async" alt="Ilustración del hotel para mascotas con la mascota del hospital vestida de botones junto a un carrito de equipaje"></div></div></div>
         </li>
       </ul>
 
@@ -469,10 +475,10 @@ setTimeout(function(){ if(!window.__pascal){ document.documentElement.classList.
     </header>
     <div class="bento" id="bento">
       <div class="mos mos--a" data-reveal="tilt" data-delay="0">
-        <article class="mos__in mos--azul">
+        <article class="mos__in mos--azul mos--foto">
           <i class="mos__spot" aria-hidden="true"></i>
           <span class="burb b1" aria-hidden="true"></span><span class="burb b2" aria-hidden="true"></span><span class="burb b3" aria-hidden="true"></span><span class="burb b4" aria-hidden="true"></span><span class="burb b5" aria-hidden="true"></span>
-          <svg class="ic ic--xl mos__ic spin-slow" aria-hidden="true"><use href="#i-scissors"/></svg>
+          <img class="mos__foto" src="assets/img/estetica-canina.jpg" width="1600" height="913" loading="lazy" decoding="async" alt="Ilustración de la estética canina profesional con la mascota del hospital sosteniendo tijeras y una máquina de corte">
           <h3>Estética canina profesional</h3>
           <p>Baño, corte y cuidado de su pelaje para que salga radiante.</p>
           <a class="mos__cta" data-wa="estetica" href="#contacto">Preguntar por estética canina <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -553,15 +559,14 @@ setTimeout(function(){ if(!window.__pascal){ document.documentElement.classList.
       <div class="cont__info" data-reveal="up">
         <ul class="datos">
           <li><span class="datos__ic"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg></span><div><small>WhatsApp</small><a href="tel:+522221363271">222 136 3271</a></div></li>
-          <li><span class="datos__ic datos__ic--r"><svg class="ic" aria-hidden="true"><use href="#i-pulse"/></svg></span><div><small>Urgencias</small><a href="tel:+522223346140">222 334 61 40</a></div></li>
-          <li><span class="datos__ic"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span><div><small>Teléfono fijo</small><a href="tel:+522222845725">222 284 57 25</a></div></li>
-          <li><span class="datos__ic"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></span><div><small>Dirección</small><span>Calzada Zavaleta #703, Plaza Paraíso</span></div></li>
+          <li><span class="datos__ic datos__ic--r"><svg class="ic" aria-hidden="true"><use href="#i-pulse"/></svg></span><div><small>Teléfono y urgencias</small><a href="tel:+522222436473">222 243 64 73</a></div></li>
+          <li><span class="datos__ic"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></span><div><small>Dirección</small><span>43 Poniente #106, Col. Huexotitla, C.P. 72534, Puebla, Pue.</span></div></li>
           <li><span class="datos__ic datos__ic--n"><svg class="ic" aria-hidden="true"><use href="#i-lab"/></svg></span><div><small>Horario</small><span>Urgencias y laboratorio: 24 horas</span></div></li>
         </ul>
         <div class="mapa">
-          <iframe title="Mapa del Hospital Veterinario Pascal" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Calzada+Zavaleta+703+Plaza+Paraiso+Puebla&amp;output=embed"></iframe>
+          <iframe title="Mapa del Hospital Veterinario Pascal" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Pascal+Hospital+Veterinario+Y+Est%C3%A9tica+Canina,+Av+43+Pte+106,+Huexotitla,+72534+Puebla,+Pue.&amp;output=embed"></iframe>
         </div>
-        <a class="btn btn--vidrio mag" href="https://www.google.com/maps/search/?api=1&amp;query=Calzada+Zavaleta+703+Plaza+Paraiso+Puebla" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Cómo llegar</a>
+        <a class="btn btn--vidrio mag" href="https://maps.app.goo.gl/BgYJvDNaPbnvczfw9" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Cómo llegar</a>
       </div>
 
       <form class="form" id="form" novalidate data-reveal="up" data-delay="120" aria-describedby="formMsg">
@@ -578,7 +583,7 @@ setTimeout(function(){ if(!window.__pascal){ document.documentElement.classList.
         <button class="btn btn--nar btn--lg form__submit" id="formBtn" type="submit"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span>Enviar por WhatsApp: quiero que me atiendan</span></button>
         <div class="form__links">
           <a class="btn btn--nar mag" data-wa="camino" href="#contacto">Voy en camino</a>
-          <a class="link-claro" href="tel:+522223346140"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Llamar a urgencias</a>
+          <a class="link-claro" href="tel:+522222436473"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Llamar a urgencias</a>
         </div>
       </form>
     </div>
@@ -603,7 +608,7 @@ setTimeout(function(){ if(!window.__pascal){ document.documentElement.classList.
   <div class="wrap foot__grid">
     <div class="foot__brand">
       <div class="chapa"><img src="assets/logo.png" width="372" height="128" loading="lazy" alt="Hospital Veterinario Pascal, boutique y estética canina"></div>
-      <p>Calzada Zavaleta #703, Plaza Paraíso.<br>Urgencias y laboratorio: 24 horas.</p>
+      <p>43 Poniente #106, Col. Huexotitla, C.P. 72534, Puebla, Pue.<br>Urgencias y laboratorio: 24 horas.</p>
     </div>
     <nav class="foot__nav" aria-label="Enlaces del pie de página">
       <a href="#urgencias">Urgencias</a><a href="#especialidades">Especialidades</a><a href="#tecnologia">Tecnología</a><a href="#hospital">Hospital</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a>

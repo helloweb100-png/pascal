@@ -159,6 +159,9 @@ html.menu-open{overflow:hidden}
 .hero__grid{display:grid;gap:2rem;align-items:center;width:100%;max-width:1240px;margin-inline:auto}
 .hero__copy{display:flex;flex-direction:column;align-items:flex-start;gap:1.2rem;will-change:transform}
 .chip-live{display:inline-flex;align-items:center;gap:.7rem;padding:.5rem 1rem;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font:600 .82rem var(--f-b)}
+.hero__chips{display:flex;flex-wrap:wrap;gap:.6rem}
+.chip-live--gatos{gap:.5rem;background:rgba(247,147,30,.2);border-color:rgba(247,147,30,.75)}
+.chip-live--gatos .ic{width:1.2em;height:1.2em;color:var(--naranja-h)}
 .h1__l{display:block}
 .wd{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em}
 .wd>span{display:inline-block;transition:transform .9s var(--ease);transition-delay:calc(var(--i)*70ms)}
@@ -416,6 +419,12 @@ html.menu-open{overflow:hidden}
 .mos--navy{background:linear-gradient(135deg,#06214A,#0A3A7A);color:#fff}
 .mos__ic{position:absolute!important;top:1.5rem;right:1.5rem;z-index:2;opacity:.9}
 .spin-slow{animation:wob 5s ease-in-out infinite alternate}
+/* Estética: ilustración del cliente dentro de su tarjeta (arriba en móvil, a la derecha desde tableta) */
+.mos__foto{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:20px;margin-bottom:.5rem;box-shadow:0 0 0 1px rgba(255,255,255,.3),0 18px 40px -18px rgba(6,33,74,.7)}
+@media (min-width:768px){
+  .mos__foto{position:absolute!important;top:1.75rem;right:1.75rem;width:44%;margin:0}
+  .mos--foto h3,.mos--foto p{max-width:46%}
+}
 .burb{position:absolute!important;bottom:-40px;border-radius:50%;border:1.5px solid rgba(255,255,255,.65);background:rgba(255,255,255,.08);animation:burb 7s linear infinite;z-index:1!important}
 .b1{left:10%;width:22px;height:22px}.b2{left:28%;width:36px;height:36px;animation-duration:9s;animation-delay:-3s}.b3{left:48%;width:16px;height:16px;animation-duration:6s;animation-delay:-1s}.b4{left:66%;width:30px;height:30px;animation-duration:8s;animation-delay:-5s}.b5{left:82%;width:20px;height:20px;animation-duration:7.5s;animation-delay:-2s}
 @keyframes burb{0%{transform:translateY(0) translateX(0);opacity:0}15%{opacity:1}100%{transform:translateY(-340px) translateX(14px);opacity:0}}
